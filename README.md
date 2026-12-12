@@ -25,8 +25,6 @@ I'm continuously expanding my knowledge in data analytics and business intellige
 - **Data Quality & Validation** – Data integrity checks, reconciliation, anomaly detection and accuracy assessment.
 - **Business Intelligence & Decision Support** – Translating analytical findings into actionable business insights.
 
--
-
 ---
 
 ## Contact
