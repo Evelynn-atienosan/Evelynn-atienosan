@@ -13,18 +13,19 @@ I'm continuously expanding my knowledge in data analytics and business intellige
 
 ---
 
-##  Technical Skills
-- **Data Cleaning & Transformation**
--  **Data Storytelling**
-- **Spreadsheet Management and Automation**
-- **AI Assisted Data Analysis**
-- **SQL Querying**
-- **Python (Pandas,NumPy,Matplotlib,Seaborn)**
-- **Power BI**
-- **DAX**
-- **Data Visualization and Dashboard Development**
-- **Business Intelligence**
 
+## Technical Skills
+
+- **Advanced Excel** – Advanced formulas, PivotTables, Power Query, Power Pivot and automated reporting.
+- **Data Modelling & ETL Processes** – Data integration, transformation, relational data modelling and data preparation.
+- **Advanced SQL & Database Management** – CTEs, window functions, subqueries and database optimization.
+- **Business Performance Analysis** – KPI development, performance monitoring and trend analysis.
+- **Advanced Power BI** – Data modelling, DAX measures, Power Query, semantic models and interactive reporting.
+- **AI-Powered Analytics & Workflow Automation** – AI-assisted analysis, automated reporting workflows and intelligent data processing.
+- **Data Quality & Validation** – Data integrity checks, reconciliation, anomaly detection and accuracy assessment.
+- **Business Intelligence & Decision Support** – Translating analytical findings into actionable business insights.
+
+-
 
 ---
 
