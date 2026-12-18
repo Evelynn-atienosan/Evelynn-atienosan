@@ -50,6 +50,23 @@ Developed an interactive Power BI dashboard using SQL, Python, and DAX that comb
 🔗[View Repository](https://github.com/Evelynn-atienosan/Customer-Segmentation-Customer-Value-Analysis) | 📊  [View Dashboard](https://github.com/Evelynn-atienosan/Customer-Segmentation-Customer-Value-Analysis/blob/main/PowerBI/RFM%20analysis.pbix)
 
 
+### Lending Club Loan Default & Credit Risk Analysis
+
+**Business Problem:**  
+Lending institutions need to understand the borrower and loan characteristics associated with default to assess credit risk, monitor portfolio performance, and identify areas of higher risk.
+
+**BI Solution:**  
+Developed an interactive Power BI dashboard using Python and DAX to analyse loan portfolio performance and default risk. Cleaned and prepared the Lending Club dataset using Pandas, classified loan outcomes, and analysed borrower and loan characteristics across three dashboard views: Portfolio Overview, Borrower Risk Analysis, and Loan Characteristics & Default.
+
+**Business Insights:**
+- Analysed approximately **1 million loans**, identifying a **20.09% default rate** across finalized loan outcomes.
+- Default rates increased from approximately **15% for borrowers with DTI below 10%** to **34% for borrowers with DTI between 40–50%**.
+- Loans with a **60-month term had a 32% default rate**, compared with approximately **16% for 36-month loans**.
+- Identified a clear increase in default rates across loan grades, from approximately **4% for Grade A to nearly 50% for Grade G**.
+- Enabled stakeholders to explore portfolio performance and identify borrower segments and loan characteristics associated with higher default risk.
+
+🔗 [View Repository](https://github.com/Evelynn-atienosan/LOAN_DEFAULT_ANALYSIS) | 📊 [View Dashboard](https://github.com/Evelynn-atienosan/LOAN_DEFAULT_ANALYSIS/blob/main/Power_bi/Loan_default_analysis.pbix)
+
 ### MOBILE-MONEY-IN-KENYA
 
 **Business Problem:**  
